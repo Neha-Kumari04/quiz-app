@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "What is the capital of France?",
+    "options": ["London", "Berlin", "Paris", "Madrid"],
+    "correctAnswer": "Paris"
+  },
+  {
+    "id": 2,
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "correctAnswer": "Mars"
+  },
+  {
+    "id": 3,
+    "question": "What is the largest ocean on Earth?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+    "correctAnswer": "Pacific Ocean"
+  },
+  {
+    "id": 4,
+    "question": "Who painted the Mona Lisa?",
+    "options": ["Vincent van Gogh", "Pablo Picasso", "Leonardo da Vinci", "Michelangelo"],
+    "correctAnswer": "Leonardo da Vinci"
+  },
+  {
+    "id": 5,
+    "question": "What is the chemical symbol for gold?",
+    "options": ["Go", "Gd", "Au", "Ag"],
+    "correctAnswer": "Au"
+  },
+  {
+    "id": 6,
+    "question": "How many continents are there on Earth?",
+    "options": ["5", "6", "7", "8"],
+    "correctAnswer": "7"
+  },
+  {
+    "id": 7,
+    "question": "What is the speed of light approximately?",
+    "options": ["300,000 km/s", "150,000 km/s", "500,000 km/s", "100,000 km/s"],
+    "correctAnswer": "300,000 km/s"
+  },
+  {
+    "id": 8,
+    "question": "Which element has the atomic number 1?",
+    "options": ["Helium", "Oxygen", "Carbon", "Hydrogen"],
+    "correctAnswer": "Hydrogen"
+  },
+  {
+    "id": 9,
+    "question": "What year did World War II end?",
+    "options": ["1943", "1944", "1945", "1946"],
+    "correctAnswer": "1945"
+  },
+  {
+    "id": 10,
+    "question": "Which is the longest river in the world?",
+    "options": ["Amazon River", "Yangtze River", "Mississippi River", "Nile River"],
+    "correctAnswer": "Nile River"
+  }
+]
